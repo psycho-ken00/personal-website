@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<title id="title">外骨骼人因评价框架公开示意</title>
+<desc id="desc">以感知维度、影响因素、评价指标三个层级展示桌面研究框架。仅使用宽泛类别，不含内部指标、数据或产品测试结果。</desc>
+<rect width="1200" height="600" rx="20" fill="#F4F6F9"/>
+<text x="54" y="66" fill="#223650" font-family="Inter,'PingFang SC',sans-serif" font-size="34" font-weight="700">外骨骼人因评价框架</text>
+<text x="54" y="103" fill="#667C93" font-family="Inter,'PingFang SC',sans-serif" font-size="19">从外部研究与标准提炼的三层桌面研究结构</text>
+<path d="M54 124h1092" stroke="#CFDDEB" stroke-width="2"/>
+<g font-family="Inter,'PingFang SC',sans-serif" text-anchor="middle">
+<rect x="54" y="154" width="164" height="108" rx="16" fill="#2D669D"/>
+<text x="136" y="218" fill="#fff" font-size="24" font-weight="700">感知维度</text>
+<rect x="238" y="154" width="286" height="108" rx="16" fill="#E8ECFA" stroke="#CFDDEB" stroke-width="2"/>
+<text x="381" y="217" fill="#223650" font-size="25" font-weight="700">安全性</text>
+<rect x="544" y="154" width="286" height="108" rx="16" fill="#E8ECFA" stroke="#CFDDEB" stroke-width="2"/>
+<text x="687" y="217" fill="#223650" font-size="25" font-weight="700">舒适性</text>
+<rect x="850" y="154" width="296" height="108" rx="16" fill="#E8ECFA" stroke="#CFDDEB" stroke-width="2"/>
+<text x="998" y="217" fill="#223650" font-size="25" font-weight="700">兼容性</text>
+<rect x="54" y="283" width="164" height="108" rx="16" fill="#D9A942"/>
+<text x="136" y="347" fill="#223650" font-size="24" font-weight="700">影响因素</text>
+<rect x="238" y="283" width="209" height="108" rx="16" fill="#FFF5DE" stroke="#EDD89D" stroke-width="2"/>
+<text x="342" y="346" fill="#223650" font-size="23" font-weight="700">结构</text>
+<rect x="467" y="283" width="209" height="108" rx="16" fill="#FFF5DE" stroke="#EDD89D" stroke-width="2"/>
+<text x="571" y="346" fill="#223650" font-size="23" font-weight="700">材料</text>
+<rect x="696" y="283" width="209" height="108" rx="16" fill="#FFF5DE" stroke="#EDD89D" stroke-width="2"/>
+<text x="800" y="346" fill="#223650" font-size="23" font-weight="700">人体工学</text>
+<rect x="925" y="283" width="221" height="108" rx="16" fill="#FFF5DE" stroke="#EDD89D" stroke-width="2"/>
+<text x="1035" y="346" fill="#223650" font-size="23" font-weight="700">任务场景</text>
+<rect x="54" y="412" width="164" height="108" rx="16" fill="#3C8A79"/>
+<text x="136" y="476" fill="#fff" font-size="24" font-weight="700">评价指标</text>
+<rect x="238" y="412" width="438" height="108" rx="16" fill="#E5F0ED" stroke="#B8D8CE" stroke-width="2"/>
+<text x="457" y="475" fill="#223650" font-size="25" font-weight="700">生理变化</text>
+<rect x="696" y="412" width="450" height="108" rx="16" fill="#E5F0ED" stroke="#B8D8CE" stroke-width="2"/>
+<text x="921" y="475" fill="#223650" font-size="25" font-weight="700">主观感受</text>
+</g>
+<text x="54" y="565" fill="#667C93" font-family="Inter,'PingFang SC',sans-serif" font-size="17">公开脱敏重绘 · 层级与类别来自桌面研究，不代表内部产品测试</text>
+</svg>

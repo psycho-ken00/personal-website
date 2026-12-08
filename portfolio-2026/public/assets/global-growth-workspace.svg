@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Global Growth Copilot 工作台结构重绘示意</title>
+<desc id="desc">研究、创意、投放规划与营销分析四步工作流，右侧为研究助手。画面不是产品真实截图。</desc>
+<rect width="960" height="600" fill="#f5f7fb"/>
+<rect x="28" y="28" width="904" height="544" rx="20" fill="#fff" stroke="#dce5ef" stroke-width="2"/>
+<rect x="28" y="28" width="904" height="69" rx="20" fill="#fff"/>
+<path d="M28 97h904" stroke="#dce5ef" stroke-width="2"/>
+<circle cx="65" cy="63" r="17" fill="none" stroke="#172033" stroke-width="4"/>
+<path d="m56 69 10-11 7 6 8-12" fill="none" stroke="#3264d9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="99" y="67" fill="#172033" font-family="Arial,sans-serif" font-size="20" font-weight="700">GLOBAL GROWTH <tspan fill="#3264d9">COPILOT</tspan></text>
+<text x="100" y="85" fill="#718098" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">RESEARCH → CREATE → PLAN → OPTIMIZE</text>
+<rect x="28" y="97" width="205" height="475" fill="#fbfcfe"/>
+<path d="M233 97v475" stroke="#dce5ef" stroke-width="2"/>
+<text x="52" y="136" fill="#8d9bb1" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">GROWTH WORKSPACE</text>
+<rect x="43" y="160" width="174" height="47" rx="9" fill="#eaf0ff"/>
+<text x="56" y="190" fill="#315ed7" font-family="Arial,sans-serif" font-size="16" font-weight="700">01  市场分析</text>
+<text x="56" y="241" fill="#718098" font-family="Arial,sans-serif" font-size="15">02  广告生成</text>
+<text x="56" y="291" fill="#718098" font-family="Arial,sans-serif" font-size="15">03  投放规划</text>
+<text x="56" y="341" fill="#718098" font-family="Arial,sans-serif" font-size="15">04  营销分析</text>
+<path d="M48 387h166" stroke="#dce5ef"/>
+<text x="56" y="419" fill="#718098" font-family="Arial,sans-serif" font-size="13">统一报告</text>
+<text x="56" y="452" fill="#718098" font-family="Arial,sans-serif" font-size="13">对话分析</text>
+<text x="262" y="136" fill="#718098" font-family="Arial,sans-serif" font-size="12">产品出海与品牌建立 / 市场分析</text>
+<text x="262" y="174" fill="#315ed7" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">01 / MARKET INTELLIGENCE</text>
+<text x="262" y="212" fill="#172033" font-family="Arial,sans-serif" font-size="29" font-weight="700">市场分析</text>
+<text x="262" y="241" fill="#718098" font-family="Arial,sans-serif" font-size="14">无绳框架钉枪 · 加拿大</text>
+<rect x="262" y="269" width="421" height="69" rx="10" fill="#f5f7fb" stroke="#dce5ef"/>
+<text x="280" y="294" fill="#718098" font-family="Arial,sans-serif" font-size="12">研究对象</text>
+<text x="280" y="321" fill="#172033" font-family="Arial,sans-serif" font-size="17" font-weight="700">无绳框架钉枪</text>
+<rect x="262" y="351" width="421" height="83" rx="10" fill="#f5f7fb" stroke="#dce5ef"/>
+<text x="280" y="375" fill="#718098" font-family="Arial,sans-serif" font-size="12">目标市场</text>
+<text x="280" y="402" fill="#172033" font-family="Arial,sans-serif" font-size="17" font-weight="700">加拿大</text>
+<rect x="280" y="410" width="82" height="15" rx="4" fill="#f5ecda"/>
+<text x="285" y="421" fill="#9b7228" font-family="Arial,sans-serif" font-size="10">合成演示数据</text>
+<rect x="262" y="449" width="421" height="84" rx="10" fill="#eff3fa"/>
+<text x="280" y="480" fill="#172033" font-family="Arial,sans-serif" font-size="17" font-weight="700">先明确一个定位假设</text>
+<text x="280" y="506" fill="#718098" font-family="Arial,sans-serif" font-size="12">记录假设、证据状态与后续验证方向</text>
+<rect x="705" y="130" width="202" height="403" rx="14" fill="#fff" stroke="#dce5ef" stroke-width="2"/>
+<text x="724" y="159" fill="#315ed7" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">CONTEXTUAL COPILOT</text>
+<text x="724" y="190" fill="#172033" font-family="Arial,sans-serif" font-size="20" font-weight="700">研究助手</text>
+<text x="724" y="215" fill="#718098" font-family="Arial,sans-serif" font-size="11">围绕当前项目继续追问</text>
+<path d="M705 234h202" stroke="#dce5ef"/>
+<text x="724" y="263" fill="#718098" font-family="Arial,sans-serif" font-size="11">当前上下文：市场分析</text>
+<rect x="721" y="288" width="170" height="56" rx="8" fill="#f5f7fb"/>
+<text x="734" y="312" fill="#315ed7" font-family="Arial,sans-serif" font-size="12">↗</text>
+<text x="734" y="331" fill="#172033" font-family="Arial,sans-serif" font-size="11">让分析更贴近问题</text>
+<rect x="721" y="360" width="170" height="41" rx="7" fill="#fff" stroke="#dce5ef"/>
+<text x="734" y="385" fill="#718098" font-family="Arial,sans-serif" font-size="11">哪些信息仍需验证？</text>
+<rect x="721" y="414" width="170" height="41" rx="7" fill="#fff" stroke="#dce5ef"/>
+<text x="734" y="439" fill="#718098" font-family="Arial,sans-serif" font-size="11">调整行动计划</text>
+<text x="47" y="558" fill="#8d9bb1" font-family="Arial,sans-serif" font-size="10">基于用户提供的 D1 演示页面重绘 · 非产品截图 · 数据仅为演示</text>
+</svg>

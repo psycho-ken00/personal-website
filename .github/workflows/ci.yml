@@ -1,47 +1,48 @@
-name: Deploy MkDocs site
+name: Deploy portfolio site
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
-
     steps:
       - name: Check out source
         uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          fetch-depth: 0
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: portfolio-2026/package-lock.json
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.x"
+      - name: Install dependencies
+        working-directory: portfolio-2026
+        run: npm ci
 
-      - name: Cache dependencies
-        uses: actions/cache@v4
-        with:
-          key: mkdocs-material-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
-          path: ~/.cache/pip
-          restore-keys: |
-            mkdocs-material-${{ runner.os }}-
-
-      - name: Install MkDocs Material
-        run: pip install -r requirements.txt
-
-      - name: Verify production build
-        run: mkdocs build --strict
-
-      - name: Configure deployment identity
-        run: |
-          git config user.name github-actions[bot]
-          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+      - name: Build site for GitHub Pages
+        working-directory: portfolio-2026
+        env:
+          SITE_BASE: /personal-website/
+        run: npm run build
 
       - name: Publish to gh-pages
-        run: mkdocs gh-deploy --force
-
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd portfolio-2026/dist
+          touch .nojekyll
+          git init
+          git add -A
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Deploy portfolio from ${GITHUB_SHA}"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:gh-pages

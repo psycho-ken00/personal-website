@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">从上一代用户反馈到设计建议的研究路径</title>
+<desc id="desc">上一代产品反馈经过多光照与多视角研究，形成环境适配、可读性和显示设计建议，并沉淀测试评估规范。</desc>
+<rect width="960" height="330" rx="18" fill="#f1f6fc"/>
+<g font-family="Arial,'PingFang SC',sans-serif">
+<text x="34" y="39" fill="#245681" font-size="18" font-weight="700">从用户反馈到设计依据</text>
+<g stroke="#c2d7ed" stroke-width="2" fill="#fff"><rect x="34" y="75" width="235" height="178" rx="15"/><rect x="363" y="75" width="235" height="178" rx="15"/><rect x="692" y="75" width="235" height="178" rx="15"/></g>
+<g fill="#315b88" font-size="13" font-weight="700"><text x="55" y="108">01 / 业务输入</text><text x="384" y="108">02 / 实验发现</text><text x="713" y="108">03 / 设计输出</text></g>
+<g fill="#15263e" font-size="20" font-weight="700"><text x="55" y="143">上一代产品用户反馈</text><text x="384" y="143">不同光强与视角</text><text x="713" y="143">优化方向与规范</text></g>
+<g fill="#596f8d" font-size="14"><text x="55" y="176">亮度与屏幕阅读体验</text><text x="55" y="202">需要进一步优化</text><text x="384" y="176">强光可视性、暗光舒适性</text><text x="384" y="202">侧向观察与信息辨识</text><text x="713" y="176">环境适配、可读性与配色</text><text x="713" y="202">测试评估规范 V1.0</text></g>
+<path d="m285 164 42 0m-12-11 12 11-12 11m299-11 42 0m-12-11 12 11-12 11" fill="none" stroke="#3673aa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="291" fill="#7c91aa" font-size="12">研究路径重绘示意 · 不展示内部产品信息或原始数据</text>
+</g>
+</svg>
