@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">折叠屏开合速度与角度关系示意图</title>
+  <desc id="desc">依据提供的低分辨率参考图重绘的概念性趋势示意。曲线为人工绘制，不包含原始数据点、拟合参数或真实数值。</desc>
+  <rect width="1200" height="640" fill="#f7f9fc"/>
+  <rect x="48" y="40" width="1104" height="550" rx="24" fill="#ffffff" stroke="#dce4ef" stroke-width="2"/>
+  <text x="94" y="104" fill="#17263c" font-family="Arial, 'PingFang SC', sans-serif" font-size="31" font-weight="700">开合速度随折叠角度变化</text>
+  <text x="94" y="145" fill="#52657d" font-family="Arial, 'PingFang SC', sans-serif" font-size="18">趋势示意 · 非真实数据 · 非原始拟合结果</text>
+  <g stroke="#e7edf5" stroke-width="2">
+    <path d="M172 222H1080 M172 298H1080 M172 374H1080 M172 450H1080"/>
+    <path d="M360 192V492 M548 192V492 M736 192V492 M924 192V492"/>
+  </g>
+  <path d="M172 192V492H1080" fill="none" stroke="#73849a" stroke-width="3"/>
+  <path d="M172 342H1080" fill="none" stroke="#9badc2" stroke-width="2" stroke-dasharray="8 8"/>
+  <path d="M182 336 C215 245 258 255 290 286 S335 341 364 310 C410 256 483 267 522 294 S566 329 600 310 C668 257 737 234 794 250 S871 265 925 257 C988 249 1031 268 1070 332" fill="none" stroke="#ed9b38" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M182 348 C220 437 253 439 288 404 S327 350 358 378 C405 433 486 425 528 394 S569 360 602 379 C669 429 743 454 798 438 S876 421 926 431 C991 443 1034 419 1070 349" fill="none" stroke="#4b78c2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="800" cy="250" r="8" fill="#ed9b38"/>
+  <circle cx="800" cy="438" r="8" fill="#4b78c2"/>
+  <text x="879" y="225" fill="#aa6319" font-family="Arial, 'PingFang SC', sans-serif" font-size="20" font-weight="600">展开方向示意</text>
+  <text x="879" y="474" fill="#345c9e" font-family="Arial, 'PingFang SC', sans-serif" font-size="20" font-weight="600">合拢方向示意</text>
+  <text x="541" y="533" fill="#485b72" font-family="Arial, 'PingFang SC', sans-serif" font-size="20">折叠角度（无数值刻度）</text>
+  <text x="118" y="475" transform="rotate(-90 118 475)" fill="#485b72" font-family="Arial, 'PingFang SC', sans-serif" font-size="20">相对开合速度</text>
+</svg>

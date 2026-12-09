@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">安克助眠音频放松度测评信息图</title>
+<desc id="desc">左侧以助眠耳塞与充电盒、候选音频、主观量表及 EEG / HRV 呈现研究对象与方法，右侧展示研究流程与交付。</desc>
+<defs>
+<linearGradient id="canvas" x2="1" y2="1"><stop stop-color="#f7faff"/><stop offset="1" stop-color="#e8f1fc"/></linearGradient>
+<linearGradient id="panel" x2=".8" y2="1"><stop stop-color="#deecff"/><stop offset="1" stop-color="#f4f9ff"/></linearGradient>
+<linearGradient id="ear" x2="1" y2="1"><stop stop-color="#b8d8f8"/><stop offset="1" stop-color="#77a9e0"/></linearGradient>
+</defs>
+<rect width="960" height="600" rx="24" fill="url(#canvas)"/>
+<text x="31" y="43" fill="#245891" font-family="Arial,'PingFang SC',sans-serif" font-size="17" font-weight="700" letter-spacing="1.2">SLEEP AUDIO EXPERIENCE RESEARCH</text>
+<text x="31" y="86" fill="#17365e" font-family="Arial,'PingFang SC',sans-serif" font-size="32" font-weight="700">安克助眠音频放松度测评</text>
+<text x="31" y="117" fill="#526b88" font-family="Arial,'PingFang SC',sans-serif" font-size="18">结合主观评价与生理指标，比较不同音频的放松体验</text>
+<path d="M31 140h898" stroke="#cbdcf0" stroke-width="2"/>
+<rect x="25" y="160" width="565" height="407" rx="21" fill="url(#panel)" stroke="#ffffff" stroke-width="3"/>
+<circle cx="489" cy="225" r="45" fill="#f8d784"/><circle cx="508" cy="211" r="39" fill="#e8f2ff"/>
+<text x="528" y="209" fill="#5b95d7" font-family="Arial,sans-serif" font-size="24" font-weight="700" transform="rotate(-11 528 209)">Z</text>
+<text x="543" y="193" fill="#5b95d7" font-family="Arial,sans-serif" font-size="17" font-weight="700" transform="rotate(-11 543 193)">z</text>
+<g fill="#fff" opacity=".9"><path d="m438 217 4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><circle cx="412" cy="272" r="3"/><circle cx="527" cy="296" r="3"/></g>
+<path d="M25 485c115-58 188-59 280-15 82 39 181 44 285 8v89H25z" fill="#dceff4"/>
+<path d="M25 523c101-25 168-12 248 21 75 31 186 27 317-25v48H25z" fill="#c9e2f3"/>
+<path d="M214 420c8-105 77-183 170-183 68 0 111 32 142 88" fill="none" stroke="#ffffff" stroke-width="3" opacity=".8"/>
+<ellipse cx="347" cy="510" rx="126" ry="17" fill="#9dbbd9" opacity=".25"/>
+<g transform="rotate(17 328 321)">
+  <ellipse cx="328" cy="321" rx="109" ry="42" fill="#f8fbff" stroke="#668bbc" stroke-width="3"/>
+  <path d="M229 323c22 18 55 29 99 29 43 0 77-11 99-29" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <path d="M348 345h35" fill="none" stroke="#adc2de" stroke-width="3" stroke-linecap="round"/>
+</g>
+<path d="M237 404c0-36 48-61 111-61s111 25 111 61c0 64-43 111-111 111s-111-47-111-111z" fill="#eef4fb" stroke="#6f91bf" stroke-width="3"/>
+<ellipse cx="348" cy="406" rx="101" ry="56" fill="#cbd9e9" stroke="#ffffff" stroke-width="7"/>
+<path d="M288 417c4-18 19-28 40-25 19 2 36 18 37 38-19 5-56 1-77-13zM379 430c2-22 19-37 39-38 17-1 30 8 33 23-20 13-49 20-72 15z" fill="#adc4e4" opacity=".8"/>
+<ellipse cx="322" cy="408" rx="12" ry="7" fill="#8daed2" opacity=".75"/>
+<ellipse cx="411" cy="411" rx="12" ry="7" fill="#8daed2" opacity=".75"/>
+<path d="M270 398c38 24 56 29 78 29 29 0 54-11 77-30" fill="none" stroke="#a7bdd8" stroke-width="3"/>
+<path d="M268 446c16 27 44 45 80 45s64-18 80-45" fill="none" stroke="#ffffff" stroke-width="5" opacity=".8"/>
+<circle cx="348" cy="485" r="4" fill="#76a4d4"/>
+<g fill="#f8fbff" stroke="#7093bf" stroke-width="3">
+  <g transform="rotate(31 311 272)">
+    <ellipse cx="311" cy="272" rx="29" ry="40"/>
+    <ellipse cx="294" cy="301" rx="21" ry="17" fill="#e2ecf8"/>
+    <ellipse cx="287" cy="310" rx="12" ry="10" fill="#edf4fc"/>
+  </g>
+  <g transform="rotate(-26 401 296)">
+    <ellipse cx="401" cy="296" rx="29" ry="40"/>
+    <ellipse cx="418" cy="325" rx="21" ry="17" fill="#e2ecf8"/>
+    <ellipse cx="426" cy="333" rx="12" ry="10" fill="#edf4fc"/>
+  </g>
+</g>
+<g fill="#ffffff" opacity=".88"><ellipse cx="305" cy="260" rx="16" ry="23" transform="rotate(31 305 260)"/><ellipse cx="395" cy="284" rx="16" ry="23" transform="rotate(-26 395 284)"/></g>
+<path d="M265 271c-6 12-14 17-23 18m-8 5-12 4M432 281l12 9m5 8 13 4" fill="none" stroke="#5b83bd" stroke-width="4" stroke-linecap="round"/>
+<g fill="#ffffffed" stroke="#d7e6f7" stroke-width="2">
+  <rect x="43" y="211" width="180" height="66" rx="32"/>
+  <rect x="43" y="355" width="180" height="66" rx="32"/>
+  <rect x="461" y="313" width="116" height="62" rx="30"/>
+  <rect x="461" y="390" width="116" height="62" rx="30"/>
+</g>
+<g fill="#245891" font-family="Arial,'PingFang SC',sans-serif">
+  <text x="96" y="238" font-size="17" font-weight="700">助眠音频方案</text>
+  <text x="96" y="258" font-size="12">多种音频类型</text>
+  <text x="96" y="382" font-size="17" font-weight="700">主观放松体验</text>
+  <text x="96" y="402" font-size="12">量表评价</text>
+  <text x="494" y="338" font-size="15" font-weight="700">EEG 指标</text>
+  <text x="494" y="358" font-size="12">脑电活动</text>
+  <text x="494" y="415" font-size="15" font-weight="700">HRV 指标</text>
+  <text x="494" y="435" font-size="12">心率变异性</text>
+</g>
+<g fill="none" stroke="#538dc8" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+  <path d="M63 237v14m7-23v30m7-16v11m7-20v20"/>
+  <rect x="62" y="369" width="23" height="28" rx="3"/><path d="M68 367h11v5H68zM68 379h11m-11 6h9m-9 6h7"/>
+  <path d="M468 348h4l4-9 5 17 5-12 4 4"/>
+  <path d="M468 418c0-7 7-10 11-4 4-6 11-3 11 4 0 8-11 16-11 16s-11-8-11-16z"/>
+</g>
+<path d="M418 548c13-20 29-37 54-43 16-5 22-12 32-28 7-12 16-23 32-25 17-3 33 6 39 22 9 23-5 42-18 58l-4 20z" fill="#9fcaf2" opacity=".76"/>
+<path d="M417 548c12-22 29-37 53-44 17-5 22-12 32-28 8-13 18-24 34-25 17-2 32 8 38 23m-42-7c-11 1-19 8-25 19m17-3c5 6 10 8 17 6m-21 11c7 5 11 6 16 4m-31 6c-6 13-4 24 1 33m-90 5c30-9 57-8 82 2" fill="none" stroke="#5e99d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M432 552c20-13 46-15 66-7 24 10 48 11 77-3" fill="none" stroke="#ffffff" stroke-width="3" opacity=".85"/>
+<path d="M50 506c50-21 77-19 119 4s78 22 120-5 72-29 110-4 86 23 146-5" fill="none" stroke="#ffffff" stroke-width="3" opacity=".9"/>
+<g fill="#ffffff" opacity=".9"><circle cx="117" cy="530" r="4"/><circle cx="134" cy="530" r="5"/><circle cx="152" cy="530" r="7"/><circle cx="173" cy="530" r="10"/><circle cx="197" cy="530" r="13"/><circle cx="221" cy="530" r="9"/><circle cx="242" cy="530" r="6"/><circle cx="260" cy="530" r="4"/></g>
+<path d="M155 527v6m16-13v20m18-27v34m18-40v46m19-28v10m18-14v18" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+<rect x="610" y="160" width="325" height="407" rx="21" fill="#f8fbff" stroke="#cbdcf0" stroke-width="2"/>
+<text x="630" y="198" fill="#173f75" font-family="Arial,'PingFang SC',sans-serif" font-size="22" font-weight="700">研究流程与交付</text>
+<g font-family="Arial,'PingFang SC',sans-serif">
+<rect x="630" y="216" width="285" height="66" rx="12" fill="#ffffff" stroke="#d2e2f3"/>
+<circle cx="653" cy="249" r="14" fill="#dceaff"/><text x="648" y="255" fill="#2867a3" font-size="16" font-weight="700">1</text>
+<text x="677" y="242" fill="#1f3655" font-size="18" font-weight="700">体验测评</text><text x="677" y="265" fill="#5d738e" font-size="14">31 名参与者 · 候选音频</text>
+<path d="M772 287v12m-6-6 6 6 6-6" fill="none" stroke="#3b78b3" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="630" y="305" width="285" height="66" rx="12" fill="#eaf5f5"/>
+<circle cx="653" cy="338" r="14" fill="#d3ebed"/><text x="648" y="344" fill="#348997" font-size="16" font-weight="700">2</text>
+<text x="677" y="331" fill="#1f3655" font-size="18" font-weight="700">数据分析</text><text x="677" y="354" fill="#5d738e" font-size="14">168 条记录 · 量表 / EEG / HRV</text>
+<path d="M772 376v12m-6-6 6 6 6-6" fill="none" stroke="#3b78b3" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="630" y="394" width="285" height="66" rx="12" fill="#eef1fd"/>
+<circle cx="653" cy="427" r="14" fill="#dfe5fb"/><text x="648" y="433" fill="#5b72b7" font-size="16" font-weight="700">3</text>
+<text x="677" y="420" fill="#1f3655" font-size="18" font-weight="700">关键发现</text><text x="677" y="443" fill="#5d738e" font-size="14">主观评价存在方案间差异</text>
+<path d="M772 465v12m-6-6 6 6 6-6" fill="none" stroke="#3b78b3" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="630" y="483" width="285" height="66" rx="12" fill="#fff4df"/>
+<circle cx="653" cy="516" r="14" fill="#fce8b9"/><text x="648" y="522" fill="#a87524" font-size="16" font-weight="700">4</text>
+<text x="677" y="509" fill="#1f3655" font-size="18" font-weight="700">研究交付</text><text x="677" y="532" fill="#5d738e" font-size="14">逐方案评价 · 方法纳入 SOP</text>
+</g>
+</svg>

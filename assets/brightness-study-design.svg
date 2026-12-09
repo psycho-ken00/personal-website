@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">小屏亮度体验研究设计示意</title>
+<desc id="desc">三类环境光、四个观察位置与三种测量方法的研究结构，不包含产品外观或原始实验数据。</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eaf3ff"/><stop offset="1" stop-color="#d4e8fb"/></linearGradient></defs>
+<rect width="960" height="600" rx="24" fill="url(#bg)"/>
+<rect x="50" y="45" width="860" height="510" rx="20" fill="#fff" stroke="#c9dcef" stroke-width="2"/>
+<text x="84" y="93" fill="#245681" font-family="Arial,'PingFang SC',sans-serif" font-size="20" font-weight="700">小屏亮度体验研究</text>
+<text x="84" y="121" fill="#7085a0" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">LIGHT × VIEWING ANGLE × EXPERIENCE</text>
+<path d="M84 147h792" stroke="#dce7f2" stroke-width="2"/>
+<text x="84" y="184" fill="#405674" font-family="Arial,'PingFang SC',sans-serif" font-size="15" font-weight="700">环境光照度</text>
+<g font-family="Arial,'PingFang SC',sans-serif" font-size="15" text-anchor="middle">
+<rect x="84" y="205" width="236" height="82" rx="12" fill="#eef2fb"/><circle cx="127" cy="246" r="17" fill="#435d9e"/><path d="M119 243a10 10 0 1 0 15-11 12 12 0 1 1-15 11" fill="#eef2fb"/><text x="217" y="252" fill="#263b5d">暗光</text>
+<rect x="362" y="205" width="236" height="82" rx="12" fill="#edf6f8"/><circle cx="405" cy="246" r="17" fill="#80afc2"/><path d="M405 224v-7m0 58v-7m-22-22h-7m58 0h-7" stroke="#80afc2" stroke-width="3"/><text x="496" y="252" fill="#263b5d">日常室内</text>
+<rect x="640" y="205" width="236" height="82" rx="12" fill="#fff4de"/><circle cx="683" cy="246" r="17" fill="#f3c65d"/><path d="M683 221v-8m0 67v-8m-25-26h-8m67 0h-8" stroke="#f3c65d" stroke-width="3"/><text x="774" y="252" fill="#263b5d">强光</text>
+</g>
+<text x="84" y="337" fill="#405674" font-family="Arial,'PingFang SC',sans-serif" font-size="15" font-weight="700">观察位置</text>
+<g fill="#eaf1fa" stroke="#b8d1ea"><rect x="84" y="357" width="175" height="66" rx="10"/><rect x="289" y="357" width="175" height="66" rx="10"/><rect x="494" y="357" width="175" height="66" rx="10"/><rect x="699" y="357" width="175" height="66" rx="10"/></g>
+<g fill="#315b88" font-family="Arial,'PingFang SC',sans-serif" font-size="16" font-weight="700" text-anchor="middle"><text x="171" y="398">左侧</text><text x="376" y="398">正面</text><text x="581" y="398">右侧</text><text x="786" y="398">上方</text></g>
+<path d="M84 451h792" stroke="#dce7f2" stroke-width="2"/>
+<text x="84" y="490" fill="#405674" font-family="Arial,'PingFang SC',sans-serif" font-size="15" font-weight="700">测量与访谈</text>
+<g fill="#536b88" font-family="Arial,'PingFang SC',sans-serif" font-size="14"><text x="233" y="490">主观可视性与舒适性</text><text x="477" y="490">视觉搜索任务</text><text x="679" y="490">半结构化访谈</text></g>
+<text x="84" y="534" fill="#7c91aa" font-family="Arial,'PingFang SC',sans-serif" font-size="12">24 名有效参与者 · 脱敏重绘示意 · 非原始实验图</text>
+</svg>

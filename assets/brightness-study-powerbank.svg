@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">移动电源小屏亮度体验研究示意</title>
+<desc id="desc">以环境光照、观察视角、测量与访谈方法，以及带小屏幕的移动电源轮廓呈现研究对象。设备为重绘示意。</desc>
+<defs>
+  <linearGradient id="front" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263442"/><stop offset="1" stop-color="#111a23"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="9" dy="15" stdDeviation="13" flood-color="#53749a" flood-opacity=".3"/></filter>
+</defs>
+<rect width="960" height="600" fill="#f7f9fc"/>
+<text x="78" y="88" fill="#245681" font-family="Arial,'PingFang SC',sans-serif" font-size="21" font-weight="700">移动电源小屏亮度体验研究</text>
+<text x="78" y="115" fill="#7085a0" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">LIGHT × VIEWING ANGLE × EXPERIENCE</text>
+<path d="M78 139h803" stroke="#dce7f2" stroke-width="2"/>
+<text x="78" y="181" fill="#405674" font-family="Arial,'PingFang SC',sans-serif" font-size="15" font-weight="700">环境光照度</text>
+<g font-family="Arial,'PingFang SC',sans-serif" font-size="15" font-weight="700">
+<rect x="78" y="197" width="190" height="62" rx="11" fill="#eef2fb"/><circle cx="111" cy="228" r="15" fill="#435d9e"/><path d="M106 224a10 10 0 1 0 11-10 9 9 0 1 1-11 10" fill="#eef2fb"/><text x="148" y="234" fill="#263b5d">暗光</text>
+<rect x="78" y="271" width="190" height="62" rx="11" fill="#edf6f8"/><circle cx="111" cy="302" r="15" fill="#80afc2"/><text x="148" y="308" fill="#263b5d">日常室内</text>
+<rect x="78" y="345" width="190" height="62" rx="11" fill="#fff4de"/><circle cx="111" cy="376" r="15" fill="#f3c65d"/><text x="148" y="382" fill="#263b5d">强光</text>
+</g>
+<text x="78" y="450" fill="#405674" font-family="Arial,'PingFang SC',sans-serif" font-size="15" font-weight="700">观察视角</text>
+<g fill="#eaf1fa" stroke="#b8d1ea"><rect x="78" y="466" width="75" height="39" rx="8"/><rect x="161" y="466" width="75" height="39" rx="8"/><rect x="244" y="466" width="75" height="39" rx="8"/><rect x="327" y="466" width="75" height="39" rx="8"/></g>
+<g fill="#315b88" font-family="Arial,'PingFang SC',sans-serif" font-size="12" font-weight="700" text-anchor="middle"><text x="115" y="491">左侧</text><text x="198" y="491">正面</text><text x="281" y="491">右侧</text><text x="364" y="491">上方</text></g>
+<path d="M310 192v214" stroke="#dce7f2" stroke-width="2"/>
+<text x="344" y="224" fill="#405674" font-family="Arial,'PingFang SC',sans-serif" font-size="15" font-weight="700">测量与访谈</text>
+<g fill="#49617d" font-family="Arial,'PingFang SC',sans-serif" font-size="16">
+  <text x="344" y="274">主观可视性与舒适性</text>
+  <text x="344" y="323">视觉搜索任务</text>
+  <text x="344" y="372">半结构化访谈</text>
+</g>
+<g fill="#4d83bc"><circle cx="332" cy="268" r="3"/><circle cx="332" cy="317" r="3"/><circle cx="332" cy="366" r="3"/></g>
+<g filter="url(#shadow)" transform="translate(235 63) scale(.8)" opacity=".78">
+  <rect x="516" y="135" width="227" height="374" rx="29" fill="url(#front)" stroke="#263849" stroke-width="6"/>
+  <rect x="529" y="151" width="201" height="344" rx="23" fill="#101a24" stroke="#778b9e" stroke-width="3"/>
+  <path d="M540 164c30-15 115-12 165-3" fill="none" stroke="#f3f7fb" stroke-width="7" opacity=".43" stroke-linecap="round"/>
+  <rect x="559" y="202" width="143" height="135" rx="13" fill="#1b2d36" stroke="#3c5966" stroke-width="3"/>
+  <circle cx="605" cy="246" r="24" fill="none" stroke="#54ce94" stroke-width="7" stroke-dasharray="116 35" transform="rotate(-90 605 246)"/>
+  <path d="M595 247h20m-10-10v20" stroke="#b5f5d4" stroke-width="4" stroke-linecap="round"/>
+  <rect x="570" y="287" width="121" height="7" rx="3" fill="#60b4c9"/><rect x="570" y="303" width="86" height="6" rx="3" fill="#8da7af"/><rect x="570" y="318" width="103" height="6" rx="3" fill="#8da7af"/>
+</g>
+<path d="M327 425h263" stroke="#dce7f2" stroke-width="2"/>
+<text x="78" y="540" fill="#7c91aa" font-family="Arial,'PingFang SC',sans-serif" font-size="12">24 人体验研究 · 多光照与观察视角 · 设备外观为重绘示意</text>
+</svg>

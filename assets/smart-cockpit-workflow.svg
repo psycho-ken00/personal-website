@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+<title id="title">匿名化眼动研究流程示意</title>
+<desc id="desc">眼动采集、自动映射、逐帧人工审核与 AOI 分析的抽象流程；非真实实验数据。</desc>
+<rect width="900" height="360" rx="16" fill="#F4F6F9"/>
+<text x="38" y="57" fill="#223650" font-family="Inter,'PingFang SC',sans-serif" font-size="27" font-weight="700">从眼动采集到可复核的分析</text>
+<text x="38" y="85" fill="#62758B" font-family="Inter,'PingFang SC',sans-serif" font-size="15">匿名化流程示意，不包含真实实验数据或内部界面</text>
+<path d="M38 108h824" stroke="#CFDDEB" stroke-width="2"/>
+<g font-family="Inter,'PingFang SC',sans-serif">
+<rect x="38" y="141" width="184" height="153" rx="13" fill="#E8ECFA"/>
+<text x="55" y="177" fill="#2D669D" font-size="16" font-weight="700">01 眼动采集</text>
+<circle cx="130" cy="226" r="21" fill="none" stroke="#2D669D" stroke-width="4"/>
+<circle cx="130" cy="226" r="7" fill="#F4C865"/>
+<text x="55" y="275" fill="#52677E" font-size="14">实验执行与记录</text>
+<rect x="251" y="141" width="184" height="153" rx="13" fill="#EEF3F9"/>
+<text x="268" y="177" fill="#2D669D" font-size="16" font-weight="700">02 自动映射</text>
+<rect x="292" y="202" width="102" height="52" rx="8" fill="#FFFFFF" stroke="#9AADC2"/>
+<path d="M307 240 328 217l20 15 20-18" fill="none" stroke="#9AADC2" stroke-width="3"/>
+<circle cx="347" cy="227" r="5" fill="#F4C865"/>
+<text x="268" y="275" fill="#52677E" font-size="14">视线落点参考图</text>
+<rect x="464" y="141" width="184" height="153" rx="13" fill="#E5F0ED"/>
+<text x="481" y="177" fill="#2D669D" font-size="16" font-weight="700">03 人工质控</text>
+<rect x="514" y="205" width="64" height="47" rx="7" fill="#FFFFFF" stroke="#9AADC2"/>
+<path d="m527 228 10 10 23-23" fill="none" stroke="#2D669D" stroke-width="4" stroke-linecap="round"/>
+<text x="481" y="275" fill="#52677E" font-size="14">审核并修正误差帧</text>
+<rect x="677" y="141" width="185" height="153" rx="13" fill="#FFF6E5"/>
+<text x="694" y="177" fill="#2D669D" font-size="16" font-weight="700">04 AOI 分析</text>
+<rect x="724" y="201" width="87" height="53" rx="7" fill="#FFFFFF" stroke="#9AADC2"/>
+<path d="M753 202v52m-29-26h87" stroke="#CFDDEB" stroke-width="2"/>
+<circle cx="755" cy="227" r="6" fill="#F4C865"/>
+<text x="694" y="275" fill="#52677E" font-size="14">注视时长与次数</text>
+</g>
+<path d="m226 217 18 0m-8-8 8 8-8 8m201-8h18m-8-8 8 8-8 8m201-8h18m-8-8 8 8-8 8" fill="none" stroke="#9AADC2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
