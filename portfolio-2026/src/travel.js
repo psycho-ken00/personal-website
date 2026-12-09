@@ -51,12 +51,12 @@ const tx=(zh,en,english)=>english?en:zh;
 export function renderTravelSection(english,asset){
   const labels=['全部',...travelContinents];
   return `<section id="travel" class="section wrap travel-section" aria-labelledby="travel-title">
-    <div class="travel-heading"><div><p class="travel-kicker">WORLD EXPLORATION</p><h2 id="travel-title">${tx('我的足迹','Places I’ve Visited',english)}</h2><p>${tx('在世界地图上查看我到访的城市与岛屿。','Cities and one island I have visited, marked on the map.',english)}</p></div>
+    <div class="travel-heading section-head"><div><h2 id="travel-title"><span>${tx('我的足迹','World Exploration',english)}</span><em>/ ${tx('World Exploration','我的足迹',english)}</em></h2><p>${tx('在世界地图上查看我到访的城市与岛屿。','Cities and one island I have visited, marked on the map.',english)}</p></div>
     <div class="travel-stats" aria-label="${tx('到访统计','Travel totals',english)}"><div><strong>${travelStats.continents}</strong><span>${tx('大洲','continents',english)}</span></div><div><strong>${travelStats.countries}</strong><span>${tx('国家','countries',english)}</span></div><div><strong>${travelStats.cities}</strong><span>${tx('城市','cities',english)}</span></div></div></div>
-    <div class="travel-panel"><div class="travel-toolbar"><div class="travel-filters" role="group" aria-label="${tx('按大洲筛选','Filter by continent',english)}">${labels.map(label=>`<button type="button" data-travel-continent="${label}" aria-pressed="${label==='全部'}">${label==='全部'?tx('全部','All',english):english?continentEnglish[label]:label}</button>`).join('')}</div><label class="travel-search"><span class="sr">${tx('搜索大洲、国家或城市','Search continent, country or city',english)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="travel-search" type="search" autocomplete="off" placeholder="${tx('搜索大洲、国家或城市','Search continents, countries or cities',english)}"></label><button class="travel-reset" type="button" id="travel-reset">${tx('重置视图','Reset view',english)}</button></div>
-    <div class="travel-map-head"><p id="travel-result" role="status"></p><div class="travel-zoom" role="group" aria-label="${tx('地图缩放','Map zoom',english)}"><button type="button" data-travel-zoom="out" aria-label="${tx('缩小地图','Zoom out',english)}">−</button><span id="travel-zoom-level">100%</span><button type="button" data-travel-zoom="in" aria-label="${tx('放大地图','Zoom in',english)}">+</button></div></div>
+    <div class="travel-panel"><div class="travel-toolbar"><div class="travel-filters" role="group" aria-label="${tx('按大洲筛选','Filter by continent',english)}">${labels.map(label=>`<button type="button" data-travel-continent="${label}" aria-pressed="${label==='全部'}">${label==='全部'?tx('全部','All',english):english?continentEnglish[label]:label}</button>`).join('')}</div><label class="travel-search"><span class="sr">${tx('搜索大洲、国家或城市','Search continent, country or city',english)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="travel-search" type="search" autocomplete="off" placeholder="${tx('搜索大洲、国家或城市','Search continents, countries or cities',english)}"></label><button class="travel-reset" type="button" id="travel-reset">${tx('清除筛选','Clear filters',english)}</button></div>
+    <div class="travel-map-head"><p id="travel-result" role="status"></p></div>
     <div class="travel-map-viewport" id="travel-map-viewport" aria-label="${tx('到访地点世界地图','World map of visited places',english)}"><div class="travel-map-canvas" id="travel-map-canvas"><img src="${asset('world-land.svg')}" alt="" draggable="false">${travelPlaces.map(p=>{const x=(p.longitude+180)/360*100,y=(90-p.latitude)/180*100;const name=english?placeEnglish[p.id]:p.name;const country=english?countryEnglish[p.countryKey]:p.country;const continent=english?continentEnglish[p.continent]:p.continent;const full=`${name} · ${country} · ${continent}`;return `<button type="button" class="travel-pin${p.type==='island'?' travel-island':''}${x<12?' pin-left':x>88?' pin-right':''}" data-place="${p.id}" data-continent="${p.continent}" style="left:${x.toFixed(4)}%;top:${y.toFixed(4)}%" aria-label="${html(full)}"><span class="travel-pin-dot" aria-hidden="true"></span><span class="travel-tooltip" aria-hidden="true"><strong>${html(name)}</strong><small>${html(country)} · ${html(continent)}</small></span></button>`}).join('')}</div></div>
-    <p class="travel-map-hint">${tx('悬停或点选图钉查看地点；可放大地图查看密集区域。可可岛为岛屿，不计入城市数。','Hover or select a pin to see its location. Zoom in for dense areas. CocoCay is an island and is not counted as a city.',english)}</p></div></section>`;
+    <p class="travel-map-hint">${tx('悬停或点选图钉查看地点。可可岛为岛屿，不计入城市数。','Hover or select a pin to see its location. CocoCay is an island and is not counted as a city.',english)}</p></div></section>`;
 }
 
 export function bindTravelMap(){
@@ -65,25 +65,9 @@ export function bindTravelMap(){
   const canvas=document.querySelector('#travel-map-canvas');
   const search=document.querySelector('#travel-search');
   const result=document.querySelector('#travel-result');
-  const zoomLabel=document.querySelector('#travel-zoom-level');
   const pins=[...canvas.querySelectorAll('.travel-pin')];
   const english=document.documentElement.lang==='en';
-  let continent='全部',zoom=1,active=null;
-  const baseWidth=()=>Math.max(viewport.clientWidth,1000);
-  function setZoom(next,focus){
-    zoom=Math.min(4,Math.max(1,next));
-    const oldWidth=canvas.getBoundingClientRect().width||baseWidth();
-    const oldCenter=(viewport.scrollLeft+viewport.clientWidth/2)/oldWidth;
-    canvas.style.width=`${Math.round(baseWidth()*zoom)}px`;
-    zoomLabel.textContent=`${Math.round(zoom*100)}%`;
-    const newWidth=canvas.getBoundingClientRect().width;
-    viewport.scrollLeft=Math.max(0,(focus??oldCenter)*newWidth-viewport.clientWidth/2);
-  }
-  function focusPin(pin){
-    const x=parseFloat(pin.style.left)/100,y=parseFloat(pin.style.top)/100;
-    viewport.scrollLeft=Math.max(0,x*canvas.offsetWidth-viewport.clientWidth/2);
-    viewport.scrollTop=Math.max(0,y*canvas.offsetHeight-viewport.clientHeight/2);
-  }
+  let continent='全部',active=null;
   function update(){
     const query=search.value.trim().toLocaleLowerCase();
     const matches=[];
@@ -97,16 +81,11 @@ export function bindTravelMap(){
     document.querySelectorAll('[data-travel-continent]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.travelContinent===continent)));
     result.textContent=english?`${matches.length} of ${travelStats.places} places shown`:`显示 ${matches.length} / ${travelStats.places} 处地点`;
     if(active?.hidden){active.classList.remove('is-active');active=null;}
-    if(query&&matches.length===1){setZoom(3.4,parseFloat(matches[0].style.left)/100);requestAnimationFrame(()=>focusPin(matches[0]));}
-    else if(continent!=='全部'||query){setZoom(1.8);if(matches.length){const x=matches.reduce((sum,pin)=>sum+parseFloat(pin.style.left)/100,0)/matches.length;requestAnimationFrame(()=>{viewport.scrollLeft=Math.max(0,x*canvas.offsetWidth-viewport.clientWidth/2)})}}
-    else setZoom(1);
   }
   document.querySelectorAll('[data-travel-continent]').forEach(button=>button.addEventListener('click',()=>{continent=button.dataset.travelContinent;update()}));
   search.addEventListener('input',update);
   document.querySelector('#travel-reset').addEventListener('click',()=>{continent='全部';search.value='';update();viewport.scrollLeft=0;viewport.scrollTop=0});
-  document.querySelectorAll('[data-travel-zoom]').forEach(button=>button.addEventListener('click',()=>setZoom(zoom+(button.dataset.travelZoom==='in'?.5:-.5))));
-  pins.forEach(pin=>pin.addEventListener('click',()=>{active?.classList.remove('is-active');active=pin;pin.classList.add('is-active');if(zoom>1)focusPin(pin)}));
+  pins.forEach(pin=>pin.addEventListener('click',()=>{active?.classList.remove('is-active');active=pin;pin.classList.add('is-active')}));
   document.addEventListener('click',event=>{if(active&&!event.target.closest('.travel-pin')){active.classList.remove('is-active');active=null}});
-  setZoom(1);
   update();
 }
