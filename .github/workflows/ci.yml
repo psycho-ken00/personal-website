@@ -33,7 +33,7 @@ jobs:
       - name: Build site for GitHub Pages
         working-directory: portfolio-2026
         env:
-          SITE_BASE: /personal-website/
+          SITE_BASE: /
         run: npm run build
 
       - name: Publish to gh-pages
@@ -41,6 +41,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cd portfolio-2026/dist
+          test "$(cat CNAME)" = 'www.zefengchen.work'
           touch .nojekyll
           git init
           git add -A

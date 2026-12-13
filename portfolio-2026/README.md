@@ -19,7 +19,7 @@ npm ci
 npm run dev
 ```
 
-开发服务器地址为 `http://localhost:5173/`。运行 `npm run build` 生成 `dist/`，`npm run preview` 检查构建产物。推送到仓库 `main` 分支时，GitHub Actions 会使用 `SITE_BASE=/personal-website/` 构建，并发布到 `gh-pages` 分支。公开网址为 `https://psycho-ken00.github.io/personal-website/`。
+开发服务器地址为 `http://localhost:5173/`。运行 `npm run build` 生成 `dist/`，`npm run preview` 检查构建产物。推送到仓库 `main` 分支时，GitHub Actions 会使用 `SITE_BASE=/` 构建，并发布到 `gh-pages` 分支根目录；`public/CNAME` 会复制到发布根目录，供 `www.zefengchen.work` 使用。完成 GitHub Pages 域名设置与 DNS 解析后，新网址为 `https://www.zefengchen.work/`。
 
 ## 内容维护
 
