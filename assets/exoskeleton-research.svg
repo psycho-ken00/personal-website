@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">外骨骼市场与人因桌面预研示意</title>
+<desc id="desc">以抽象外骨骼结构、资料筛选数量和三层评价框架呈现早期桌面研究；不代表 vivo 内部产品。</desc>
+<rect width="960" height="600" rx="20" fill="#F4F6F9"/>
+<text x="34" y="50" fill="#2D669D" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1.7">EXOSKELETON HUMAN FACTORS RESEARCH</text>
+<text x="34" y="96" fill="#192539" font-family="Inter,'PingFang SC',sans-serif" font-size="32" font-weight="700">外骨骼机器人因与市场预研</text>
+<path d="M34 124h892" stroke="#CFDDEB" stroke-width="2"/>
+<rect x="34" y="153" width="411" height="407" rx="20" fill="#EAF0F7" stroke="#CFDDEB" stroke-width="2"/>
+<text x="56" y="189" fill="#2D669D" font-family="Inter,'PingFang SC',sans-serif" font-size="17" font-weight="700">研究对象 · 外骨骼领域</text>
+<g font-family="Inter,'PingFang SC',sans-serif" font-size="13" font-weight="700">
+  <text x="62" y="265" fill="#506780">躯干</text><rect x="100" y="247" width="11" height="55" rx="5" fill="#E58F7A"/>
+  <text x="62" y="320" fill="#506780">髋部</text><rect x="100" y="305" width="11" height="48" rx="5" fill="#F4C865"/>
+  <text x="62" y="375" fill="#506780">膝部</text><rect x="100" y="357" width="11" height="48" rx="5" fill="#78C9CC"/>
+  <text x="62" y="430" fill="#506780">踝部</text><rect x="100" y="409" width="11" height="47" rx="5" fill="#5794D1"/>
+</g>
+<g stroke="#506780" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M223 219c0-21 14-34 33-34 20 0 32 13 32 31l8 7-8 8-2 22-20 2-6 20h-34l2-25c-4-7-5-18-5-31z" fill="#F8FBFE"/>
+  <path d="M242 225c4 7 11 10 18 10m13-18h2" fill="none"/>
+  <path d="M225 273c-19 7-30 28-29 54l8 43 35 10 34-17c-3-24-12-45-12-63-4-17-13-25-36-27z" fill="#F8FBFE"/>
+  <path d="M256 292c21 16 24 39 29 59l19 31-9 10-20-12-25-49" fill="#F8FBFE"/>
+  <path d="M214 370c-3 23 1 44 17 56l-7 37 22 3 14-48-2-43z" fill="#F8FBFE"/>
+  <path d="M243 374c20 14 26 28 25 53l-5 36 22 5 9-50c0-25-16-42-33-55z" fill="#F8FBFE"/>
+  <path d="M224 461c-5 8-11 11-19 13h51l-10-10zm39 2c-4 9-8 12-15 14h58l-20-11z" fill="#2D669D"/>
+</g>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <path d="M203 285c7-13 18-21 32-22l15 8c-11 18-18 41-14 69l-27 12c-9-17-14-42-6-67z" fill="#E58F7A" opacity=".9"/>
+  <path d="M204 349c14-9 35-12 58-7l8 28-21 17-36-10z" fill="#F4C865" opacity=".9"/>
+  <path d="M218 389h38l5 27-30 9-17-13z" fill="#78C9CC"/>
+  <path d="M224 426h31l-6 37-27-2z" fill="#5794D1"/>
+  <path d="M258 414h28l3 41-28 5z" fill="#78C9CC"/>
+  <path d="M261 457h28l-4 15-22-4z" fill="#5794D1"/>
+  <path d="M205 292c-8 25-4 53 9 73m18-94c-10 21-14 45-10 66m-7 43 21 7m-7 35 25 4m15-12 19-2" fill="none" stroke="#2D669D" stroke-width="4"/>
+</g>
+<rect x="60" y="508" width="359" height="34" rx="8" fill="#FFFFFF" stroke="#CFDDEB"/>
+<text x="79" y="531" fill="#506780" font-family="Inter,'PingFang SC',sans-serif" font-size="15">抽象研究对象 · 非内部产品</text>
+<rect x="465" y="153" width="461" height="407" rx="20" fill="#FFFFFF" stroke="#CFDDEB" stroke-width="2"/>
+<text x="491" y="195" fill="#223650" font-family="Inter,'PingFang SC',sans-serif" font-size="23" font-weight="700">资料到框架</text>
+<rect x="491" y="216" width="409" height="77" rx="12" fill="#E8ECFA"/>
+<text x="512" y="246" fill="#2D669D" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700">3,000+</text>
+<text x="652" y="246" fill="#223650" font-family="Inter,'PingFang SC',sans-serif" font-size="17" font-weight="700">篇候选材料</text>
+<text x="512" y="274" fill="#657B93" font-family="Inter,'PingFang SC',sans-serif" font-size="15">文献 · 标准 · 行业资料</text>
+<path d="M695 300v23m-8-8 8 8 8-8" fill="none" stroke="#2D669D" stroke-width="3" stroke-linecap="round"/>
+<rect x="491" y="332" width="409" height="72" rx="12" fill="#E5F0ED"/>
+<text x="512" y="363" fill="#2D669D" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700">100+</text>
+<text x="628" y="363" fill="#223650" font-family="Inter,'PingFang SC',sans-serif" font-size="17" font-weight="700">篇重点资料</text>
+<text x="512" y="388" fill="#657B93" font-family="Inter,'PingFang SC',sans-serif" font-size="15">综述与核心研究</text>
+<path d="M695 411v22m-8-8 8 8 8-8" fill="none" stroke="#2D669D" stroke-width="3" stroke-linecap="round"/>
+<rect x="491" y="442" width="409" height="94" rx="12" fill="#FFF7E8"/>
+<text x="512" y="473" fill="#223650" font-family="Inter,'PingFang SC',sans-serif" font-size="20" font-weight="700">人因评价框架</text>
+<text x="512" y="505" fill="#657B93" font-family="Inter,'PingFang SC',sans-serif" font-size="16">感知维度 → 影响因素 → 评价指标</text>
+</svg>

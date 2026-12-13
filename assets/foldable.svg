@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">折叠屏开合行为研究信息图</title>
+<desc id="desc">以折叠屏从合拢到展开的几何化插画，配合角度速度研究流程，呈现两千万余条开合事件的分析与设计转化。</desc>
+<rect width="960" height="600" rx="22" fill="#F4F6F9"/>
+<text x="30" y="44" fill="#2D669D" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">FOLDABLE INTERACTION RESEARCH</text>
+<text x="30" y="87" fill="#192539" font-family="Inter,'PingFang SC',sans-serif" font-size="33" font-weight="700">折叠屏开合行为研究</text>
+<text x="30" y="120" fill="#586e87" font-family="Inter,'PingFang SC',sans-serif" font-size="18">从开合角度与速度记录，提炼动效与体验设计线索</text>
+<path d="M30 143h900" stroke="#CFDDEB" stroke-width="2"/>
+<rect x="26" y="163" width="565" height="406" rx="20" fill="#EAF0F7" stroke="#CFDDEB" stroke-width="2"/>
+<text x="48" y="201" fill="#2D669D" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">CLOSED → OPENING → OPEN</text>
+<path d="M53 458h508" stroke="#CFDDEB" stroke-width="2"/>
+<g font-family="Inter,'PingFang SC',sans-serif" text-anchor="middle">
+<text x="153" y="489" fill="#223650" font-size="17" font-weight="700">合拢</text>
+<text x="310" y="489" fill="#223650" font-size="17" font-weight="700">开合中</text>
+<text x="471" y="489" fill="#223650" font-size="17" font-weight="700">展开</text>
+</g>
+<g fill="none" stroke="#F4C865" stroke-width="5" stroke-linecap="round">
+<path d="M203 352c30-35 45-36 71-34"/><path d="m263 306 12 12-14 11"/>
+<path d="M363 320c25-30 43-33 65-31"/><path d="m417 278 12 11-13 11"/>
+</g>
+<g>
+<rect x="93" y="244" width="112" height="194" rx="17" fill="#223650"/>
+<rect x="102" y="254" width="94" height="174" rx="10" fill="#DCE7F3"/>
+<path d="M119 293h60m-60 17h44m-44 92h58" stroke="#9AADC2" stroke-width="7" stroke-linecap="round"/>
+<path d="M195 255v173" stroke="#2D669D" stroke-width="5"/>
+</g>
+<g>
+<path d="M269 270 314 254v190l-45-16q-12-4-12-16V287q0-12 12-17z" fill="#223650"/>
+<path d="m271 285 31-11v149l-31-10z" fill="#DCE7F3"/>
+<path d="M314 254 370 265q12 4 12 16v133q0 12-12 16l-56 14z" fill="#2D669D"/>
+<path d="m326 275 44 9v125l-44 13z" fill="#EDF3F9"/>
+<path d="M314 254v190" stroke="#192539" stroke-width="6"/>
+<path d="m279 375 16-19m36 28 18-28 16 15" fill="none" stroke="#F4C865" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g>
+<path d="M418 267q0-12 12-12h62v188h-62q-12 0-12-12z" fill="#2D669D"/>
+<path d="M429 268h51v160h-51z" fill="#F7FAFD"/>
+<path d="M492 255h62q12 0 12 12v164q0 12-12 12h-62z" fill="#223650"/>
+<path d="M503 268h51v160h-51z" fill="#E5EDF7"/>
+<path d="M492 255v188" stroke="#192539" stroke-width="7"/>
+<path d="m441 377 18-26 17 16m40-20 17-20 14 15" fill="none" stroke="#F4C865" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="47" y="513" width="518" height="36" rx="9" fill="#ffffff" stroke="#CFDDEB"/>
+<text x="63" y="537" fill="#506780" font-family="Inter,'PingFang SC',sans-serif" font-size="14">角度 × 速度 → 行为规律 → 动效方向与埋点建议</text>
+<rect x="612" y="163" width="322" height="406" rx="20" fill="#ffffff" stroke="#CFDDEB" stroke-width="2"/>
+<text x="633" y="202" fill="#223650" font-family="Inter,'PingFang SC',sans-serif" font-size="22" font-weight="700">研究路径与交付</text>
+<g font-family="Inter,'PingFang SC',sans-serif">
+<rect x="632" y="223" width="282" height="66" rx="12" fill="#E8ECFA"/>
+<text x="649" y="249" fill="#2D669D" font-size="25" font-weight="700">2,000 万+</text>
+<text x="649" y="273" fill="#506780" font-size="14">条开合事件记录</text>
+<rect x="632" y="305" width="282" height="66" rx="12" fill="#E5F0ED"/>
+<text x="649" y="331" fill="#223650" font-size="18" font-weight="700">角度与速度分析</text>
+<text x="649" y="355" fill="#506780" font-size="14">趋势曲线 · CDF · 分位点</text>
+<rect x="632" y="387" width="282" height="66" rx="12" fill="#EEF3F9"/>
+<text x="649" y="413" fill="#223650" font-size="18" font-weight="700">设计表达</text>
+<text x="649" y="437" fill="#506780" font-size="14">开合节奏的动效演示</text>
+<rect x="632" y="469" width="282" height="75" rx="12" fill="#FFF7E8"/>
+<text x="649" y="496" fill="#223650" font-size="18" font-weight="700">研究交付</text>
+<text x="649" y="521" fill="#506780" font-size="14">研究报告与埋点方案</text>
+</g>
+</svg>
